@@ -20,6 +20,8 @@ These are features we're looking to implement in future versions of Foundation.
 - Inky Litmus editor integration
 - Inky Campaign Monitor editor integration
 
+Looking for the Foundation for Emails Roadmap? You'll find it in the main [Foundation for Emails repo](https://github.com/zurb/foundation-emails/wiki/Roadmap)
+
 ---
 
 ### Completed Roadmap Items
