@@ -21,6 +21,8 @@ These are features we're looking to implement in future versions of Foundation.
   - No API, essentially using a headless browser and script to click through the UI. Considering this step is usually done a few times and about a 5-10min process, automating it across all emails could really speed things up.
 - npm run email my@email.com other@email.com to send test emails directly from local machine.
 
+---
+
 ### Completed Roadmap Items
 
 - Grunt version of Inky - [Grunt Inky on npm](https://www.npmjs.com/package/grunt-inky) via @Miw0
