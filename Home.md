@@ -6,7 +6,7 @@ A high-level look at the future of Inky for Foundation for Emails.
 
 ### [Testing Guide](Testing-Guide)
 
-An overview of the tests that support the framework.
+An overview of the tests how tests work and how to add them.
 
 ### [Documentation](Working-with-the-Documentation)
 
