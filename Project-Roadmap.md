@@ -1,4 +1,7 @@
-These are features we're looking to implement in future versions of Foundation.
+These are features we're looking to implement in future versions of Inky.
+
+Looking for the Foundation for Emails Roadmap? You'll find it in the main [Foundation for Emails repo](https://github.com/zurb/foundation-emails/wiki/Roadmap)
+
 
 **Want to get involved?** Check out the issues linked to each item below, or browse the ["Help Wanted"](https://github.com/zurb/foundation-emails/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) tag on our issue tracker.
 
@@ -19,8 +22,6 @@ These are features we're looking to implement in future versions of Foundation.
 - Inky Mailchimp editor integration
 - Inky Litmus editor integration
 - Inky Campaign Monitor editor integration
-
-Looking for the Foundation for Emails Roadmap? You'll find it in the main [Foundation for Emails repo](https://github.com/zurb/foundation-emails/wiki/Roadmap)
 
 ---
 
