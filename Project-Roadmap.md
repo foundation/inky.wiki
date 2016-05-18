@@ -3,7 +3,7 @@ These are features we're looking to implement in future versions of Foundation.
 **Want to get involved?** Check out the issues linked to each item below, or browse the ["Help Wanted"](https://github.com/zurb/foundation-emails/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) tag on our issue tracker.
 
 ### Overall Plans
-- Adding possibility of extending and creating new elements[30](https://github.com/zurb/inky/pull/30) and [Architecting the Future of Foundation for Emails](http://foundation.zurb.com/forum/posts/39717-architecting-the-future-of-foundation-for-emails)
+- Adding possibility of extending and creating new elements [30](https://github.com/zurb/inky/pull/30) and [Architecting the Future of Foundation for Emails](http://foundation.zurb.com/forum/posts/39717-architecting-the-future-of-foundation-for-emails)
 
 ---
 
