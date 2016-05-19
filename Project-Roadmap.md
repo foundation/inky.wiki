@@ -14,6 +14,7 @@ Looking for the Foundation for Emails Roadmap? You'll find it in the main [Found
 
 - Standalone / Browser build [#33](https://github.com/zurb/inky/issues/33)
 - Component: `<button>` variation that uses the bulletproof Outlook approach [#35](https://github.com/zurb/inky/issues/35)
+- Component: `<code>` tag that changes code brackets and syntax highlights [49](https://github.com/zurb/inky/issues/49)
 - Component: `<table>` for creating...tablular data
 - Source ordering in Inky
 - [Rails Inky version](https://github.com/zurb/inky-rb) (and other similar integrations)
