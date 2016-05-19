@@ -17,7 +17,7 @@ Looking for the Foundation for Emails Roadmap? You'll find it in the main [Found
 - Component: `<code>` tag that changes code brackets and syntax highlights [#49](https://github.com/zurb/inky/issues/49)
 - Component: `<table>` for creating...tablular data
 - Source ordering in Inky
-- [Rails Inky version](https://github.com/zurb/inky-rb) (and other similar integrations)
+- [Rails Inky version](https://github.com/zurb/inky-rb) (and other similar integrations) [#446](https://github.com/zurb/foundation-emails/pull/446)
 - Some type of `<hr>` component [#46](https://github.com/zurb/inky/pull/46)
 - All attributes to passed into HTML [#45](https://github.com/zurb/inky/pull/45)
 - Inky Mailchimp editor integration
